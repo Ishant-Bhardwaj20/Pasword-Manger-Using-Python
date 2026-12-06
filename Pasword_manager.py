@@ -1,4 +1,4 @@
-import pyperclip
+import pyperclip # Pyperclip is used to copy and paste text using your system's clipboard.
 import os 
 
 FILE_NAME = "passwords.txt"
