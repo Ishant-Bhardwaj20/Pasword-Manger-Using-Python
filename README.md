@@ -83,4 +83,4 @@ Avoid using real account credentials with this version of the application.
 
  If you find this project useful, feel free to explore the repository and share your suggestions or feedback.
 
-**Thank you for visiting this repository!**
+This is the Project  I made in the Jpurney of my Leanring data Analytics From scratch from A paid Course named as "Data Analytics Ai-Powered course by CodeWithHarry" So i first watched the videos of him and then I started Build it without watching the video again 
