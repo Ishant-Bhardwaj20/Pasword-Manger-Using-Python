@@ -21,7 +21,7 @@ This project was developed to practice Python programming concepts such as funct
 ## 🛠️ Technologies & Libraries Used
 
 | Technology | Purpose |
-|---|---|
+|---|--|
 | Python | Core programming language |
 | Pyperclip | Copies retrieved passwords to the clipboard |
 | OS | Imported for operating-system-related functionality |
